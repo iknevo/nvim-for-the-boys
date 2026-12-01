@@ -29,7 +29,7 @@ bun run deck slides/neovim-for-absolute-beginners.md
 
 ### my dotfiles
 
-- [My nvim config](https://youtube.com/playlist?list=PLx2ksyallYzW4WNYHD9xOFrPRYGlntAft)
+- [My nvim config](https://github.com/iknevo/nvim)
 - [My vscode settings & keymaps](https://github.com/iknevo/dotwin/tree/master/vscode)
 
 ## Controls
