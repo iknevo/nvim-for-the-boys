@@ -26,6 +26,10 @@ bun run deck slides/neovim-for-absolute-beginners.md
 - [Neovim for Newbs](https://youtube.com/playlist?list=PLsz00TDipIffreIaUNk64KxTIkQaGguqn) by typecraft: a free beginner course
 - [Understanding Neovim](https://youtube.com/playlist?list=PLx2ksyallYzW4WNYHD9xOFrPRYGlntAft) by Vhyrro
 
+
+- [My nvim config](https://youtube.com/playlist?list=PLx2ksyallYzW4WNYHD9xOFrPRYGlntAft)
+- [My vscode settings & keymaps](https://github.com/iknevo/dotwin/tree/master/vscode)
+
 ## Controls
 
 - `k`: next
