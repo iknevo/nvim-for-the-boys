@@ -64,6 +64,8 @@ export default {
   keybindings: {
     next: ["k"],
     previous: ["j"],
-    quit: ["q"]
+    quit: ["q"],
+    first: ["0"],
+    last: ["$"]
   },
 } satisfies DeckUserConfig
